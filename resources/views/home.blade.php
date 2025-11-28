@@ -2,13 +2,13 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="relative bg-brand-dark text-brand-light h-[80vh] flex items-center">
-        <div class="absolute inset-0 bg-black opacity-40"></div>
+    <section class="relative bg-brand-dark text-brand-light h-[80vh] flex items-center bg-cover bg-center" style="background-image: url('{{ asset('assets/hero.jpg') }}');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 animate-fade-in-up">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 animate-fade-in-up drop-shadow-lg">
                 Experience the Perfect Brew
             </h1>
-            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-2xl mx-auto">
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-2xl mx-auto drop-shadow-md text-white">
                 Artisan coffee and freshly baked pastries, crafted with passion for the true connoisseur.
             </p>
             <a href="{{ route('menu') }}" class="inline-block bg-brand-light text-brand-dark px-8 py-3 rounded-full font-bold text-lg hover:bg-white transition shadow-lg transform hover:scale-105">

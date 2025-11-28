@@ -9,8 +9,9 @@
 
     <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
-                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Coffee Shop Interior" class="rounded-lg shadow-xl">
+            <div class="relative">
+                <div class="absolute -inset-4 bg-brand-light rounded-lg opacity-30 transform rotate-3"></div>
+                <img src="{{ asset('assets/cafe.jpg') }}" alt="IcalCafe Interior" class="relative rounded-lg shadow-xl w-full h-auto object-cover transform -rotate-1 hover:rotate-0 transition duration-500">
             </div>
             <div>
                 <h2 class="text-3xl font-serif font-bold text-brand-dark mb-6">Our Story</h2>
@@ -23,6 +24,9 @@
                 <p class="text-gray-700 leading-relaxed">
                     Whether you're here to work, chat with a friend, or simply enjoy a quiet moment alone, we hope you feel at home at IcalCafe.
                 </p>
+                <div class="mt-6 border-l-4 border-brand-dark pl-4 italic text-gray-600">
+                    "Coffee is a language in itself."
+                </div>
             </div>
         </div>
     </section>

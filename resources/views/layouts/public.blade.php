@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'IcalCafe - Best Coffee & Pastry')</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
@@ -14,10 +13,11 @@
     <!-- Navbar -->
     <nav class="bg-brand-dark text-brand-light shadow-lg sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16 items-center">
+            <div class="flex justify-between h-20 items-center">
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="{{ route('home') }}" class="text-2xl font-bold font-serif tracking-wider hover:text-white transition">
-                        <i class="fas fa-coffee mr-2"></i>IcalCafe
+                    <a href="{{ route('home') }}" class="flex items-center gap-3 text-2xl font-bold font-serif tracking-wider hover:text-white transition">
+                        <img src="{{ asset('assets/icalcafe.png') }}" alt="IcalCafe Logo" class="h-12 w-auto object-contain bg-white/10 rounded-full p-1">
+                        <span>IcalCafe</span>
                     </a>
                 </div>
                 <div class="hidden md:flex space-x-8">
@@ -52,30 +52,36 @@
 
     <!-- Footer -->
     <footer class="bg-brand-dark text-brand-light mt-12">
-        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
                 <div>
-                    <h3 class="text-xl font-bold mb-4">IcalCafe</h3>
-                    <p class="text-sm opacity-80">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="{{ asset('assets/icalcafe.png') }}" alt="IcalCafe Logo" class="h-10 w-auto bg-white/10 rounded-full p-1">
+                        <h3 class="text-xl font-bold font-serif">IcalCafe</h3>
+                    </div>
+                    <p class="text-sm opacity-80 leading-relaxed">
                         Serving the best coffee and pastries since 2024. 
-                        Made with love and passion.
+                        Made with love and passion to brighten your day.
                     </p>
                 </div>
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <h3 class="text-xl font-bold mb-4 font-serif">Quick Links</h3>
                     <ul class="space-y-2 text-sm opacity-80">
-                        <li><a href="{{ route('home') }}" class="hover:text-white">Home</a></li>
-                        <li><a href="{{ route('menu') }}" class="hover:text-white">Menu</a></li>
-                        <li><a href="{{ route('blog.index') }}" class="hover:text-white">Blog</a></li>
-                        <li><a href="{{ route('contact') }}" class="hover:text-white">Contact</a></li>
+                        <li><a href="{{ route('home') }}" class="hover:text-white transition"><i class="fas fa-chevron-right text-xs mr-2"></i>Home</a></li>
+                        <li><a href="{{ route('menu') }}" class="hover:text-white transition"><i class="fas fa-chevron-right text-xs mr-2"></i>Menu</a></li>
+                        <li><a href="{{ route('blog.index') }}" class="hover:text-white transition"><i class="fas fa-chevron-right text-xs mr-2"></i>Blog</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition"><i class="fas fa-chevron-right text-xs mr-2"></i>Contact</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Connect</h3>
+                    <h3 class="text-xl font-bold mb-4 font-serif">Connect</h3>
                     <div class="flex space-x-4 text-xl">
-                        <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="hover:text-white"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-white transition transform hover:scale-110"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-white transition transform hover:scale-110"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-white transition transform hover:scale-110"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <div class="mt-4 text-sm opacity-80">
+                        <p><i class="fas fa-envelope mr-2"></i> hello@icalcafe.com</p>
                     </div>
                 </div>
             </div>

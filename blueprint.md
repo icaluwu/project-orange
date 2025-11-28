@@ -23,43 +23,43 @@ Ini adalah project laravel 12 yang digunakan sebagai E-Commerce kopi dan pastry,
 ### Public Website
 *   **Pages:** Home, About, Menu, Contact, Blog (Index & Show).
 *   **Design:** Modern, responsive (Desktop to Mobile), interactive animations.
-*   **Colors:** (`#452829`),(`(232, 209, 197)`).
+*   **Colors:** (`#452829`),(`#E8D1C5`).
 *   **Icons:** FontAwesome (Free).
 
 ## Implementation Plan
 
 ### 1. Setup & Configuration
-*   [ ] Configure `blueprint.md` (This file).
-*   [ ] Verify Tailwind CSS setup.
-*   [ ] Configure SQLite database.
-*   [ ] Install FontAwesome and TinyMCE.
+*   [x] Configure `blueprint.md` (This file).
+*   [x] Verify Tailwind CSS setup.
+*   [x] Configure SQLite database.
+*   [x] Install FontAwesome and TinyMCE.
 
 ### 2. Database & Models
-*   [ ] Create `Post` model and migration (title, slug, content, image, meta fields, views).
-*   [ ] Seed Admin User.
+*   [x] Create `Post` model and migration (title, slug, content, image, meta fields, views).
+*   [x] Seed Admin User.
 
 ### 3. Backend Logic (Controllers)
-*   [ ] `PublicController`: Handle Home, About, Services, Contact pages.
-*   [ ] `MenuController`: Handle menu including checkout (using QRIS or Transfer)
-*   [ ] `BlogController`: Handle public blog listing and single post view.
-*   [ ] `Admin\AuthController`: Handle login/logout.
-*   [ ] `Admin\DashboardController`: Analytics logic.
-*   [ ] `Admin\PostController`: CRUD logic for posts.
-*   [ ] `Admin\ListController`: CRUD logic for menu.
+*   [x] `PublicController`: Handle Home, About, Services, Contact pages.
+*   [x] `MenuController`: Handle menu including checkout (using QRIS or Transfer)
+*   [x] `BlogController`: Handle public blog listing and single post view.
+*   [x] `Admin\AuthController`: Handle login/logout.
+*   [x] `Admin\DashboardController`: Analytics logic.
+*   [x] `Admin\PostController`: CRUD logic for posts.
+*   [x] `Admin\ListController`: CRUD logic for menu.
 
 ### 4. Routes
-*   [ ] Define Web Routes (Public & Admin with Middleware).
+*   [x] Define Web Routes (Public & Admin with Middleware).
 
 ### 5. Views & Frontend
-*   [ ] **Layouts:** `public-layout` (Navbar, Footer) and `admin-layout` (Sidebar, Header).
-*   [ ] **Home Page:** Hero, Services Snippet, Testimonials, Blog Snippet, Contact Snippet.
-*   [ ] **About Page:** Motivation, Founders.
-*   [ ] **Menu Page:** List of menu, Aesthetic with add to cart button.
-*   [ ] **Contact Page:** Info, Socials, Form.
-*   [ ] **Blog Pages:** Grid Index, Single Post View.
-*   [ ] **Admin Pages:** Login, Dashboard, Post List, Create/Edit Post (TinyMCE integration).
+*   [x] **Layouts:** `public-layout` (Navbar, Footer) and `admin-layout` (Sidebar, Header).
+*   [x] **Home Page:** Hero, Services Snippet, Testimonials, Blog Snippet, Contact Snippet.
+*   [x] **About Page:** Motivation, Founders.
+*   [x] **Menu Page:** List of menu, Aesthetic with add to cart button.
+*   [x] **Contact Page:** Info, Socials, Form.
+*   [x] **Blog Pages:** Grid Index, Single Post View.
+*   [x] **Admin Pages:** Login, Dashboard, Post List, Create/Edit Post (TinyMCE integration).
 
 ### 6. Styling & Polish
-*   [ ] Apply custom color palette in `tailwind.config.js`.
-*   [ ] Add animations (fade-in, hover effects).
-*   [ ] Ensure responsive design.
+*   [x] Apply custom color palette in `tailwind.config.js` (configured in app.css).
+*   [x] Add animations (fade-in, hover effects).
+*   [x] Ensure responsive design.

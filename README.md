@@ -1,59 +1,163 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# IcalCafe - Website E-Commerce Cafe FnB
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Laravel](https://img.shields.io/badge/Laravel-12.0-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-## About Laravel
+## 📖 Deskripsi Proyek
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**IcalCafe** adalah aplikasi E-Commerce full-stack yang dirancang khusus untuk bisnis *Food & Beverage* (FnB), khususnya kedai kopi dan toko kue. Proyek ini dikembangkan sebagai portofolio profesional untuk menunjukkan kemampuan pengembangan web modern yang tangguh, aman, dan responsif.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Aplikasi ini tidak hanya berfungsi sebagai etalase digital yang estetis untuk menu kopi dan *pastry*, tetapi juga dilengkapi dengan sistem manajemen konten (CMS) yang kuat. Hal ini memungkinkan pemilik bisnis untuk mengelola inventaris produk, menulis artikel blog untuk keperluan SEO, dan memantau analitik dasar—semua dari satu dashboard admin yang terintegrasi.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### Mengapa Teknologi Ini?
+*   **Laravel 12**: Framework PHP yang kuat dan elegan untuk backend yang aman dan skalabel.
+*   **Blade & Vite**: Kombinasi templating engine dan build tool super cepat untuk performa frontend yang optimal.
+*   **Tailwind CSS (v4)**: Framework CSS *utility-first* untuk desain antarmuka yang modern dan responsif dengan cepat.
+*   **SQLite**: Database ringan yang memudahkan proses setup dan deployment awal.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 📑 Daftar Isi
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+*   [Deskripsi Proyek](#-deskripsi-proyek)
+*   [Fitur Utama](#-fitur-utama)
+*   [Instalasi](#-cara-menginstal-dan-menjalankan-proyek)
+*   [Penggunaan](#-cara-menggunakan-proyek)
+*   [Struktur Proyek](#-struktur-proyek)
+*   [Kredit](#-kredit)
+*   [Lisensi](#-lisensi)
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## ✨ Fitur Utama
 
-### Premium Partners
+### 🏢 Panel Admin (CMS)
+*   **Otentikasi Aman**: Login tunggal untuk administrator.
+*   **Manajemen Menu (CRUD)**: Tambah, edit, dan hapus produk (Kopi, Pastry, Roti) lengkap dengan stok dan harga.
+*   **Blog SEO**: Tulis artikel menarik menggunakan **Rich Text Editor (TinyMCE)** untuk meningkatkan visibilitas mesin pencari.
+*   **Dashboard Analitik**: Pantau jumlah postingan, produk, dan total tayangan blog.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 🌐 Website Publik
+*   **Desain Responsif**: Tampilan menawan di desktop, tablet, dan ponsel.
+*   **Halaman Menu**: Katalog produk yang dikategorikan dengan simulasi fitur "Add to Cart".
+*   **Blog**: Halaman blog interaktif untuk menarik pelanggan.
+*   **Informasi Kontak**: Formulir kontak dan integrasi peta/sosial media.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## ⚙️ Cara Menginstal dan Menjalankan Proyek
 
-## Code of Conduct
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini di mesin lokal Anda:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Prasyarat
+Pastikan Anda telah menginstal:
+*   PHP >= 8.2
+*   Composer
+*   Node.js & NPM
 
-## Security Vulnerabilities
+### Langkah Instalasi
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+1.  **Clone Repositori**
+    ```bash
+    git clone https://github.com/username/icalcafe.git
+    cd icalcafe
+    ```
 
-## License
+2.  **Instal Dependensi PHP**
+    ```bash
+    composer install
+    ```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+3.  **Instal Dependensi Frontend**
+    ```bash
+    npm install
+    ```
+
+4.  **Konfigurasi Environment**
+    Salin file contoh `.env` dan buat kunci aplikasi baru:
+    ```bash
+    cp .env.example .env
+    php artisan key:generate
+    ```
+
+5.  **Setup Database**
+    Buat file database SQLite (jika belum ada) dan jalankan migrasi serta seeder untuk membuat akun admin:
+    ```bash
+    touch database/database.sqlite
+    php artisan migrate:fresh --seed
+    ```
+    > **Catatan:** Perintah `--seed` sangat penting karena akan membuat akun Admin default.
+
+6.  **Link Storage**
+    Hubungkan folder publik ke penyimpanan sistem untuk gambar:
+    ```bash
+    php artisan storage:link
+    ```
+
+7.  **Jalankan Aplikasi**
+    Buka dua terminal terpisah untuk menjalankan server backend dan frontend:
+    
+    *Terminal 1 (Laravel Server):*
+    ```bash
+    php artisan serve
+    ```
+    
+    *Terminal 2 (Vite Development):*
+    ```bash
+    npm run dev
+    ```
+
+Akses aplikasi di browser Anda melalui: `http://localhost:8000`
+
+---
+
+## 🚀 Cara Menggunakan Proyek
+
+### Akses Publik
+Pengunjung dapat melihat halaman beranda, menu, blog, dan menghubungi admin tanpa perlu login.
+
+### Akses Admin
+Untuk mengelola konten, Anda harus masuk ke panel admin.
+
+1.  Buka URL: `http://localhost:8000/admin/login`
+2.  Gunakan kredensial berikut:
+
+    | Role | Email | Password |
+    | :--- | :--- | :--- |
+    | **Admin** | `admin@icalcafe.com` | `password` |
+
+3.  Setelah login, Anda akan diarahkan ke **Dashboard**.
+4.  Gunakan sidebar untuk navigasi ke **Posts** (Blog) atau **Menu / Products**.
+
+---
+
+## 📂 Struktur Proyek
+
+Struktur folder utama dalam proyek Laravel ini:
+
+*   `app/Models`: Definisi data untuk `User`, `Post`, dan `Product`.
+*   `app/Http/Controllers`: Logika backend (`Admin\PostController`, `PublicController`, dll).
+*   `database/migrations`: Skema database.
+*   `resources/views`: Tampilan antarmuka (Frontend & Admin).
+    *   `layouts`: Template utama (`public.blade.php`, `admin.blade.php`).
+    *   `admin`: Halaman khusus admin.
+*   `routes/web.php`: Definisi rute aplikasi.
+
+---
+
+## 🤝 Kredit
+
+Proyek ini dibuat dan dikelola oleh pengembang portofolio ini.
+
+*   **Framework**: [Laravel](https://laravel.com/)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **Icons**: [FontAwesome](https://fontawesome.com/)
+*   **Rich Text Editor**: [TinyMCE](https://www.tiny.cloud/)
+*   **Fonts**: [Instrument Sans](https://fonts.bunny.net/family/instrument-sans) via Bunny Fonts
+
+---
+
+## 📝 Lisensi
+
+Proyek ini adalah perangkat lunak open-source yang dilisensikan di bawah [MIT license](https://opensource.org/licenses/MIT).
